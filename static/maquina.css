@@ -1,0 +1,131 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+body {
+    font-family: 'Lexend', sans-serif;
+    background-color: #ffffff;
+}
+.logo{
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.header {
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.10);
+}
+.header-container {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 24px;
+  width: 100%;
+}
+
+.navbar-left {
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.menu {
+  justify-self: center;
+}
+
+.menu-container {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+  padding: 6px 8px;
+  margin: 0;
+  background-color: #67696e37;
+  border-radius: 18px;
+}
+
+.btn {
+  font-weight: 600;
+  white-space: nowrap;
+  display: flex;
+  height: 56px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  line-height: 1.15;
+  color: black;
+  padding: 10px 18px;
+  background-color: transparent;
+  border: none;
+  border-radius: 16px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn:hover {
+  color: aliceblue;
+  background-color: #0126de;
+  box-shadow: 0 6px 10px rgba(0, 8, 47, 0.25);
+  border-bottom: 5px solid #000000;
+}
+
+.btn.ativo {
+  background-color: #0832FB;
+  color: #ffffff;
+  border-bottom: 5px solid #000000;
+  box-shadow: none;
+  transform: translateY(2px);
+}
+.btn.ativo:hover {
+  background-color: #0126de;
+  color: #ffffff;
+  border-bottom: 7px solid #000000;
+  box-shadow: none;
+  cursor: pointer;
+  transform: translateY(2px);
+}
+
+@media (max-width: 1150px) {
+  .header-container {
+    padding: 8px 14px;
+    gap: 8px;
+  }
+
+  .logo {
+    height: 32px;
+  }
+
+  .menu-container {
+    gap: 6px;
+    padding: 4px 6px;
+  }
+
+  .btn {
+    white-space: normal;
+    font-size: 13px;
+    height: 46px;
+    padding: 6px 10px;
+    border-radius: 12px;
+  }
+}
+
+@media (max-width: 720px) {
+  .header-container {
+    grid-template-columns: 1fr auto;
+  }
+  .menu {
+    grid-column: 1 / -1;
+    order: 3;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}

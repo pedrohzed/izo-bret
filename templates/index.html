@@ -1,0 +1,10 @@
+{% extends 'template.html' %}
+
+{% block title %}Início - IZObret{% endblock %}
+
+{% block css %}{{ url_for('static', filename='style.css')}}{% endblock %}
+
+{% block content %}
+  <h1>Bem-vindo à página inicial!</h1>
+  <p>O header acima já veio automaticamente do base.html.</p>
+{% endblock %}

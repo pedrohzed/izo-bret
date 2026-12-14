@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}IZObret{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href={% block css %}{{ url_for('static', filename='style.css')}} {% endblock %}>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="/" class="navbar-left">
+                <img class="logo" src="{{ url_for('static', filename='images/logo-reduzida.svg') }}" height="40">
+            </a>
+
+            <nav class="menu" aria-label="Menu principal">
+                <ul class="menu-container">
+                    <li><a href="{{ url_for('inicio') }}" class="btn {{ 'ativo' if request.endpoint == 'inicio' else ''}}">Início</a></li>
+                    <li><a href="{{ url_for('maquina')}}" class="btn {{ 'ativo' if request.endpoint == 'maquina' else ''}}">Máquina de Faíscas</a></li>
+                    <li><a href="#metodo-cientifico" class="btn">Método Científico</a></li>
+                    <li><a href="#missoes-e-canvas" class="btn">Missões e Canvas</a></li>
+                    <li><a href="#minha-oficina" class="btn">Minha Oficina</a></li>
+                </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>
