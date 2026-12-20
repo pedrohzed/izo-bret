@@ -1,10 +1,13 @@
 {% extends 'template.html' %}
 
-{% block title %}Início - IZObret{% endblock %}
+{% block title %}IZObret{% endblock %}
 
-{% block css %}{{ url_for('static', filename='style.css')}}{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+{% endblock %}
+
+{% block header_menu %}{% endblock %}
 
 {% block content %}
-  <h1>Bem-vindo à página inicial!</h1>
-  <p>O header acima já veio automaticamente do base.html.</p>
+<h1 class="titulo">Inovação pode ser feita por qualquer um.</h1>
 {% endblock %}

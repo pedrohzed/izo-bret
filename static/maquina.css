@@ -5,9 +5,21 @@
   box-sizing: border-box;
   font-family: inherit;
 }
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
 body {
+    color: #ffffff;
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
     font-family: 'Lexend', sans-serif;
     background-color: #ffffff;
+    background-image:
+    linear-gradient(to right, rgba(255, 252, 252, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(251, 248, 248, 0.08) 1px, transparent 1px);
+    background-size: 24px 24px;
 }
 .logo{
   justify-self: start;
@@ -61,7 +73,7 @@ body {
   justify-content: center;
   text-decoration: none;
   line-height: 1.15;
-  color: black;
+  color: #000c0c;
   padding: 10px 18px;
   background-color: transparent;
   border: none;
@@ -96,6 +108,48 @@ body {
 main {
   gap: 20px;
   padding: 30px;
+  flex: 1;
+}
+
+.footer {
+  margin-top: auto;
+  background-color: #ffffff;
+  color: #f4f4f5;
+  padding: 32px 20px 16px;
+  width: 100%;
+}
+
+.footer-container {
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #e4e4e7;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  width: 100%;
+  margin: 24px auto 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255, 0.12);
+  font-size: 0.875rem;
+  color: #a1a1aa;
 }
 
 @media (max-width: 1150px) {
@@ -116,7 +170,7 @@ main {
   .btn {
     white-space: normal;
     font-size: 13px;
-    height: 46px;
+    height: 40px;
     padding: 6px 10px;
     border-radius: 12px;
   }
