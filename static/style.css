@@ -52,7 +52,7 @@ body {
   gap: 12px;
 }
 
-.btn-auth,
+.btn-login,
 .btn-create {
   display: inline-flex;
   align-items: center;
@@ -66,12 +66,12 @@ body {
   transition: transform 0.15s, background-color 0.2s, color 0.2s;
 }
 
-.btn-auth{
+.btn-login{
   color: #1f2937;
   background-color: #f3f5ff;
 }
 
-.btn-auth:hover {
+.btn-login:hover {
   background-color: #e5e9ff;
 }
 
