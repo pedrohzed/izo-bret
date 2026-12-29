@@ -10,43 +10,33 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    <header class="header">
-        <div class="header-container">
-            <a href="{{ url_for('inicio') }}" class="navbar-left">
+    <header class="index-header">
+        <div class="index-header-container">
+            <a href="{{ url_for('index') }}" class="logo">
                 <img class="logo" src="{{ url_for('static', filename='images/logo-reduzida.svg') }}" alt="IZObret" height="40">
             </a>
-            <nav class="menu" aria-label="Menu principal">
-                <ul class="menu-container">
-                    <li><a href="{{ url_for('inicio') }}" class="btn {{ 'ativo' if request.endpoint == 'inicio' else '' }}">Início</a></li>
-                    <li><a href="{{ url_for('maquina') }}" class="btn {{ 'ativo' if request.endpoint == 'maquina' else '' }}">Máquina de Faíscas</a></li>
-                    <li><a href="{{ url_for('metodo') }}" class="btn {{ 'ativo' if request.endpoint == 'metodo' else '' }}">Método Científico</a></li>
-                    <li><a href="{{ url_for('missoes') }}" class="btn {{ 'ativo' if request.endpoint == 'missoes' else '' }}">Missões e Canvas</a></li>
-                    <li><a href="#minha-oficina" class="btn">Minha Oficina</a></li>
-                </ul>
-            </nav>
-            <div class="header-actions">
-                <a href="{{ url_for('inicio') }}" class="btn-entrar">Entrar</a>
-                <a href="{{ url_for('maquina') }}" class="btn-criar">Criar Conta</a>
+            <div class="index-header-actions">
+                <a href="{{ url_for('login') }}" class="btn-login">Login</a>
+                <a href="{{ url_for('register') }}" class="btn-create">Create account</a>
             </div>
         </div>
     </header>
-
     <main>
     </main>
-
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-brand">
+    <footer class="index-footer">
+        <div class="index-footer-container">
+            <div class="index-footer-brand">
                 <img src="{{ url_for('static', filename='images/logo-reduzida.svg') }}" alt="IZObret" height="36">
-                <p>Qualquer um pode inovar com IZObret</p>
+                <p>Anyone can innovate with **IZObret**</p>
             </div>
-            <nav class="footer-links" aria-label="Links do rodapé">
-                <a href="{{ url_for('inicio') }}">Início</a>
+            <nav class="index-footer-links">
+                <a href="{{ url_for('index') }}">Home
+                </a>
                 <a href="#sobre">Sobre</a>
                 <a href="#contato">Contato</a>
             </nav>
         </div>
-        <div class="footer-bottom">
+        <div class="index-footer-bottom">
             <p>&copy; 2026 IZObret. Todos os direitos reservados.</p>
         </div>
     </footer>
