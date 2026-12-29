@@ -90,11 +90,17 @@ body {
   box-shadow: 0 1px 0 #000000;
 }
 
-main {
+.index-main {
   gap: 20px;
   padding: 30px;
   flex: 1;
   min-height: 100vh;
+}
+
+.index-main h1 {
+  background-color: #0126de;
+  width: auto;
+  padding: 12px;
 }
 
 .index-footer,
