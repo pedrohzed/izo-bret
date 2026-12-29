@@ -191,7 +191,7 @@ main {
   width: auto;
 }
 
-.footer-links {Inovação pode ser feInovação pode ser feita por qualquer um.Inovação pode ser feita por qualquer um.ita por qualquer um.
+.footer-links {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
