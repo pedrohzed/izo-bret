@@ -3,9 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+    <title>Login</title>
 </head>
 <body>
-    
+    <header class="login-header">
+        <div class="login-header-container">
+            <a href="{{ url_for('index') }}" class="logo">
+                <img class="logo" src="{{ url_for('static', filename='images/logo-reduzida.svg') }}" alt="IZObret" height="40">
+            </a>
+        </div>
+    </header>
+    <main>
+        
+    </main>
+    <footer class="index-footer">
+        <div class="index-footer-container">
+            <div class="index-footer-brand">
+                <img src="{{ url_for('static', filename='images/logo-reduzida.svg') }}" alt="IZObret" height="36">
+                <p>Anyone can innovate with IZObret</p>
+            </div>
+            <nav class="index-footer-links">
+                <a href="{{ url_for('index') }}">Home
+                </a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+        <div class="index-footer-bottom">
+            <p>&copy; 2026 IZObret. Todos os direitos reservados.</p>
+        </div>
+    </footer>
 </body>
 </html>
