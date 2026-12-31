@@ -14,11 +14,17 @@
             </a>
         </div>
     </header>
-    <main>
-        <section class="register-box">
-            <header class="register-header">
+    <main class="auth-main">
+        <section class="auth-box">
+            <header class="auth-header">
                 <img src="{{ url_for('static', filename='images/izobret.svg')}}" alt="">
             </header>
+            <form action="" method="post">
+                <input type="text" placeholder="Insert your email here" name="emailForm" id="emailForm">
+                <input type="password" placeholder="Insert your password here">
+                <button type="submit">Create your account</button>
+                <p>Already have an account?<a href="{{ url_for('login')}}"> Login</a> </p>
+            </form>
         </section>
     </main>
     <footer class="auth-footer">
