@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
-    <title>Login</title>
+    <title>Login | IZObret</title>
 </head>
 <body>
     <header class="auth-header">
@@ -14,8 +14,18 @@
             </a>
         </div>
     </header>
-    <main>
-        
+    <main class="auth-main">
+        <section class="auth-box">
+            <header class="auth-box-header">
+                <img src="{{ url_for('static', filename='images/izobret.svg')}}" alt="">
+            </header>
+            <form action="" method="post">
+                <input type="text" placeholder="Insert your email here" name="emailForm" id="emailForm">
+                <input type="password" placeholder="Insert your password here">
+                <button type="submit">Login</button>
+                <p>Doesn't have an account?<a href="{{ url_for('register')}}"> Create your account</a> </p>
+            </form>
+        </section>
     </main>
     <footer class="auth-footer">
         <div class="auth-footer-container">
